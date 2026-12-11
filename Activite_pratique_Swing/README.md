@@ -27,3 +27,14 @@ L'application démarre sur `app.ActivitePratiqueApp`. Le tableau de bord propose
 
 ## Intégration à un projet existant
 Sauvegardez votre projet avant toute fusion. Comparez les packages et remplacez uniquement les fichiers dont vous avez besoin. Ne copiez pas deux fois une classe portant le même nom dans le même package.
+<img width="1916" height="1079" alt="image" src="https://github.com/user-attachments/assets/a1c89fc4-796d-48d5-8d65-dd94875bc42f" />
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/97290d05-88cd-4ac4-96d3-35cfe7b3c515" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/45c0e883-2bca-47c0-8167-34e9d09036e6" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/03b7c097-6a07-48af-9513-8f782dd76dca" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/77389772-e441-437e-b3b4-d26cb4d84ca5" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2c369504-1704-4515-ae0a-ee9d2ba9418a" />
+
+
+
+
+
